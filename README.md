@@ -1,6 +1,6 @@
 <div align="center">
 
-# &lt;/&gt; PixelStack
+# &lt;/&gt; Corpse
 
 **Développeur web freelance · France**
 
